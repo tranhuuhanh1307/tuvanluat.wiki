@@ -2,13 +2,8 @@ rong vòng 10 năm trở lại đây cùng với sự phát triển như vũ bã
 
 Xu hướng tiêu dùng an toàn của nhiều người tiêu dùng đã giúp nhiều doanh nghiệp trong nước đầu tư hệ thống dây truyền sản xuất và cải tiến chất lượng bao bì mẫu mã sản phẩm. Một công ty sản xuất bánh kẹo muốn đưa sản phẩm ra bên ngoài thị trường cần phải tiến hành thủ tục công bố chất lượng sản phẩm bánh kẹo, hay công bố tiêu chuẩn chất lượng sản phẩm bánh kẹo trong nước. Nắm bắt được xu hướng phát triển của thị trường này và mong muốn đồng hành cùng các doanh nghiệp trong quá trình phát triển, công ty tư vấn luật bravolaw xin tư vấn cho các công ty về thủ tục công bố tiêu chuẩn chất lượng sản phẩm bánh kẹo.
 
-[Xin giấy phép vệ sinh an toàn thực phẩm](http://luatsuonline.vn/xin-giay-phep/xin-giay-phep-ve-sinh-an-toan-thuc-pham).
-[Xin giấy chứng nhận cơ sở đủ điều kiện vệ sinh an toàn thực phẩm](http://luatsuonline.vn/xin-giay-chung-nhan-co-du-dieu-kien-ve-sinh-toan-thuc-pham.html
-).
-[Đăng ký lưu hành thực phẩm chức năng](http://luatsuonline.vn/dang-ky-luu-hanh-thuc-pham-chuc-nang.html
-)
-I. Cơ sở pháp lý [công bố chất lượng sản phẩm bánh kẹo](http://luatsuonline.vn/cong-bo-chat-luong-san-pham-banh-keo.html)
 
+I. Cơ sở pháp lý công bố chất lượng sản phẩm bánh kẹo
 - Theo luật an toàn thực phẩm số 55/2010/QH12 ngày 17 tháng 6 năm 2010.
 
 - Theo nghị định quy định chi tiết thi hành một số điều của luật an toàn thực phẩm số 38/2012/ND-CP ngày 25/4/2012.
